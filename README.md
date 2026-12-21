@@ -123,6 +123,7 @@ npm run check:packs
 
 ```text
 baek-sundeok/
+├── LICENSE                          # CC BY-NC-ND 4.0 라이선스 전문
 ├── langcore.json                    # ?pkg= 무배포 패키지 매니페스트 (schema: 1)
 ├── baek-sundeok.png                 # 원본 캐릭터 설정화
 ├── baek-sundeok-character-sheet.md  # 백순덕 캐릭터 설정 시트
@@ -137,4 +138,4 @@ baek-sundeok/
 
 ## 라이선스
 
-백순덕의 시각 아트워크, 분리된 PNG 파츠, 포트레이트 및 전용 리깅 데이터(`rig.json`, `avatar.png`, `parts/**`)는 별도 합의가 없는 한 **CC BY-NC-ND 4.0** 라이선스를 따릅니다. 자세한 조건은 [characters/baek-sundeok/LICENSE.md](./characters/baek-sundeok/LICENSE.md)에서 확인할 수 있습니다.
+이 저장소의 모든 콘텐츠(백순덕의 시각 아트워크, 설정 시트, 분리된 PNG 파츠, 포트레이트 및 전용 리깅 데이터 등)는 별도 합의가 없는 한 **CC BY-NC-ND 4.0 (Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International)** 라이선스를 따릅니다. 전문은 [LICENSE](./LICENSE)에서, 캐릭터 팩 에셋 사용 범위 요약은 [characters/baek-sundeok/LICENSE.md](./characters/baek-sundeok/LICENSE.md)에서 확인할 수 있습니다.
