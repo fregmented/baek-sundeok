@@ -1006,67 +1006,23 @@
       "opacity": 1
     },
     {
-      "id": "head_fin_R",
-      "name": "Right Knit Cat Ear",
-      "nameZh": "右针织猫耳",
+      "id": "headdress_hat",
+      "name": "Cat-Ear Knit Beanie",
+      "nameZh": "猫耳针织帽",
       "group": "accessory",
       "zIndex": 44,
-      "pivot": [
-        453,
-        274
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "parts/head_fin_R.png",
-      "bounds": {
-        "x": 405,
-        "y": 202,
-        "w": 74,
-        "h": 90
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "head_fin_L",
-      "name": "Left Knit Cat Ear",
-      "nameZh": "左针织猫耳",
-      "group": "accessory",
-      "zIndex": 45,
-      "pivot": [
-        604,
-        264
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "parts/head_fin_L.png",
-      "bounds": {
-        "x": 571,
-        "y": 188,
-        "w": 76,
-        "h": 98
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "headdress_hat",
-      "name": "Cable-Knit Beanie",
-      "nameZh": "白色针织帽",
-      "group": "accessory",
-      "zIndex": 46,
       "pivot": [
         526,
         260
       ],
-      "meshCols": 12,
-      "meshRows": 8,
+      "meshCols": 14,
+      "meshRows": 10,
       "src": "parts/headdress_hat.png",
       "bounds": {
-        "x": 414,
-        "y": 203,
-        "w": 225,
-        "h": 171
+        "x": 405,
+        "y": 188,
+        "w": 242,
+        "h": 186
       },
       "visible": true,
       "opacity": 1
@@ -1076,7 +1032,7 @@
       "name": "Hair Flower Bow & Tassel",
       "nameZh": "侧发花饰流苏",
       "group": "accessory",
-      "zIndex": 47,
+      "zIndex": 45,
       "pivot": [
         614,
         296

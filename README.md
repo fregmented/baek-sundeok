@@ -4,9 +4,9 @@
   <img src="./characters/baek-sundeok/avatar.png" alt="백순덕 포트레이트" width="220" />
 </p>
 
-**백순덕**의 오리지널 캐릭터 설정화([baek-sundeok.png](./baek-sundeok.png))와 설정 시트([baek-sundeok-character-sheet.md](./baek-sundeok-character-sheet.md))로 만든 Zero-SDK WebGL2 Live2D 캐릭터 팩입니다. Nano Banana 3 레이어 분해 워크플로우와 `rigkit`(`schema: 2`) 파이프라인을 거쳐 48개의 네이티브 투명 RGBA 파츠로 정리했습니다.
+**백순덕**의 오리지널 캐릭터 설정화([baek-sundeok.png](./baek-sundeok.png))와 설정 시트([baek-sundeok-character-sheet.md](./baek-sundeok-character-sheet.md))로 만든 Zero-SDK WebGL2 Live2D 캐릭터 팩입니다. Nano Banana 3 레이어 분해 워크플로우와 `rigkit`(`schema: 2`) 파이프라인을 거쳐 46개의 네이티브 투명 RGBA 파츠로 정리했습니다.
 
-전통 한복 위에 걸친 흰색 긴 두루마기는 팔 소매와 뒷자락까지 통째로 벗길 수 있는 독립 외투 구조입니다. 두루마기를 벗기면 안쪽 흰 저고리와 좁은 저고리 소매, 보라색 고름, 감색 주름 치마, 허리 노리개가 빈틈없이 드러납니다.
+전통 한복 위에 걸친 흰색 긴 두루마기는 팔 소매와 뒷자락까지 통째로 벗길 수 있는 독립 외투 구조이며, 고양이 귀 니트 모자와 머리 리본 역시 원클릭 소품으로 자유롭게 착탈할 수 있습니다. 두루마기를 벗기면 안쪽 흰 저고리와 좁은 저고리 소매, 보라색 고름, 감색 주름 치마, 허리 노리개가 빈틈없이 드러납니다.
 
 ---
 
@@ -18,13 +18,13 @@
   <img src="./assets/compare_coat_on_off.png" alt="원화, 두루마기 착용, 두루마기 탈착 비교" width="100%" />
 </p>
 
-왼쪽부터 원본 설정화, 48파츠 조립본(두루마기 착용), 두루마기 4개 파츠를 끈 내부 한복 차림입니다.
+왼쪽부터 원본 설정화, 46파츠 조립본(두루마기 착용), 두루마기 4개 파츠를 끈 내부 한복 차림입니다.
 
 ### LangCore Live2D Studio 구동 화면
 
-| 두루마기 착용 (기본) | 두루마기 탈착 (`두루마기 벗기` 프리셋) |
-| :---: | :---: |
-| ![두루마기 착용 스튜디오 화면](./assets/studio_durumagi_on.png) | ![두루마기 탈착 스튜디오 화면](./assets/studio_durumagi_off.png) |
+| 두루마기 착용 (기본) | 두루마기 탈착 (`두루마기 벗기` 프리셋) | 모자 탈착 (`니트 모자` 원클릭 해제) |
+| :---: | :---: | :---: |
+| ![두루마기 착용 스튜디오 화면](./assets/studio_durumagi_on.png) | ![두루마기 탈착 스튜디오 화면](./assets/studio_durumagi_off.png) | ![모자 탈착 스튜디오 화면](./assets/studio_hat_off.png) |
 
 ### 표정 · 입모양 키트 및 모션 검증
 
@@ -81,12 +81,13 @@
 
 스튜디오 좌측 표정 패널에서 `두루마기 벗기` 버튼을 누르면 위 4개 파츠가 한꺼번에 꺼집니다. 그러면 안쪽에 채색된 흰 저고리(`body_inner`), 좁은 저고리 소매와 맨손(`arm_R`, `arm_L`), 보라색 고름(`bodice_goreum`), 감색 주름 치마(`skirt_pleated`), 노리개(`waist_ribbon`)가 그대로 나타납니다. 우측 레이어 탭에서 각 파츠를 따로 켜고 끌 수도 있습니다.
 
-### 2. 주요 리깅 사양 (48파츠, `schema: 2`)
+### 2. 주요 리깅 사양 (46파츠, `schema: 2`)
 
 - **논리 캔버스**: `1080×1440`(3:4 비율) 캔버스에 원본 `864×1152` 파츠를 리샘플링 없이 배치해 모바일 상단 여백을 넉넉히 두었습니다(`eyeY / H = 0.250`).
 - **두부·경부 연동**: 턱 아래로 연장한 목(`body_inner`, `16×36` 메쉬)과 `neck_shadow` 스텐실 클리핑, 얼굴 뒤 음영을 누락 픽셀 0.00%로 채운 `back_hair` 덕분에 고개를 크게 돌려도 빈틈이 드러나지 않습니다.
+- **일체형 모자 및 원클릭 소품 탈착**: 고양이 귀와 케이블 니트 모자 본체를 하나의 파츠(`headdress_hat`)로 통합해 고개를 기울여도 귀가 분리되지 않습니다. 좌측 패널의 `니트 모자`, `머리 리본` 버튼으로 표정이나 두루마기 상태와 무관하게 한 번에 벗고 쓸 수 있습니다.
 - **표정 및 입모양**: 공막 스텐실 클리핑을 적용한 은빛 홍채·이중 하이라이트·별눈 오버레이와 감은 웃음 눈을 넣었습니다. 입은 `mouth_cavity` 스텐실 기반 AIUEO 풀 입 키트(`mouth_tongue`, `mouth_teeth`, `mouth_lip_open`, `mouth_pout`, `mouth_closed`)로 구성했습니다.
-- **물리 연동**: 긴 사이드테일(`twintail_L`)의 2단 진자 흔들림, 감색 치마와 허리 노리개(`waist_ribbon`) 스웨이, 엘프 귀(`ear_R`, `ear_L`)의 역방향 시차, 니트 고양이 귀(`head_fin_R`, `head_fin_L`)의 LED 청록 착색 없는 탄성 움직임을 모두 `rig.json` 표준 역할로 구현했습니다.
+- **물리 연동**: 긴 사이드테일(`twintail_L`)의 2단 진자 흔들림, 감색 치마와 허리 노리개(`waist_ribbon`) 스웨이, 엘프 귀(`ear_R`, `ear_L`)의 역방향 시차를 모두 `rig.json` 표준 역할로 구현했습니다.
 
 ---
 
@@ -126,7 +127,7 @@ baek-sundeok/
 ├── baek-sundeok.png                 # 원본 캐릭터 설정화
 ├── baek-sundeok-character-sheet.md  # 백순덕 캐릭터 설정 시트
 ├── master_front.png                 # 864×1152 투명 배경 기준 마스터 시트
-├── parts/                           # 48개 전체 캔버스(864×1152) 네이티브 RGBA 원본 파츠
+├── parts/                           # 46개 전체 캔버스(864×1152) 네이티브 RGBA 원본 파츠
 ├── characters/baek-sundeok/         # 배포용 캐릭터 팩 (pack.json, rig.json, avatar.png, parts/, LICENSE.md)
 ├── assets/                          # README 미리보기 이미지 에셋
 └── qa/                              # 리깅·뒷머리·표정·스튜디오 QA 검수 산출물
