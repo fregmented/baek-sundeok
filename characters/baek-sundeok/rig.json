@@ -1019,10 +1019,10 @@
       "meshRows": 10,
       "src": "parts/headdress_hat.png",
       "bounds": {
-        "x": 405,
-        "y": 188,
-        "w": 242,
-        "h": 186
+        "x": 398,
+        "y": 199,
+        "w": 249,
+        "h": 172
       },
       "visible": true,
       "opacity": 1
