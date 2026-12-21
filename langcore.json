@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "baek-sundeok",
+      "pack": "characters/baek-sundeok/pack.json"
+    }
+  ]
+}

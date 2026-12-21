@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "baek-sundeok",
+  "creator": { "name": "fregmented", "url": "https://github.com/fregmented/baek-sundeok" },
+  "order": 100,
+  "accent": "#7C6BA8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.11,
+      "offsetY": 6
+    }
+  },
+  "expressions": [
+    {
+      "id": "durumagi_off",
+      "name": "Coat Off",
+      "nameZh": "두루마기 벗기",
+      "accent": "#8B7CB8",
+      "description": "두루마기 외투와 소매를 모두 벗은 흰 저고리·감색 치마 차림",
+      "params": {
+        "ParamEyeLSmile": 0.18,
+        "ParamEyeRSmile": 0.18,
+        "ParamMouthForm": 0.25
+      },
+      "partVisibility": {
+        "jacket_torso": false,
+        "sleeve_R": false,
+        "sleeve_L": false,
+        "skirt_coat_back": false
+      },
+      "keywords": "두루마기 벗기 외투 탈착 저고리 한복 coat off durumagi jacket off sleeve off 脱外套 道袍 羽織オフ"
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "白顺德",
+      "studioTitle": "白顺德 Studio",
+      "tagline": "银发精灵韩服道袍 · 48 件（含可脱长外衣）",
+      "featureHint": "可连同宽袖整件脱下的霓虹饰边白道袍、摇曳侧马尾与诺里盖流苏物理联动",
+      "keywords": "白顺德 baek sundeok baek-sundeok 精灵 银发 韩服 道袍 针织猫耳帽 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "白順德",
+      "studioTitle": "白順德 Studio",
+      "tagline": "銀髮精靈韓服道袍 · 48 件（含可脫長外衣）",
+      "featureHint": "可連同寬袖整件脫下的霓虹飾邊白道袍、搖曳側馬尾與諾里蓋流蘇物理聯動",
+      "keywords": "白順德 baek sundeok baek-sundeok 精靈 銀髮 韓服 道袍 針織貓耳帽 換角色 switch character"
+    },
+    "en": {
+      "name": "Baek Sundeok",
+      "studioTitle": "Baek Sundeok Studio",
+      "tagline": "Silver-Haired Elf Hanbok · 48 Parts (Removable Durumagi)",
+      "featureHint": "Full removable smartwear-trim white durumagi coat (including wide sleeves), flowing side-tail & norigae tassel physics",
+      "keywords": "baek sundeok baek-sundeok elf silver hair hanbok durumagi knit cat beanie norigae switch character"
+    },
+    "ja": {
+      "name": "ペク・スンドク",
+      "studioTitle": "ペク・スンドク Studio",
+      "tagline": "銀髪エルフ韓服ツルマギ · 48パーツ（羽織着脱可）",
+      "featureHint": "袖ごと脱げるネオン縁取りの白ツルマギ・揺れるサイドテール＆ノリゲ物理連動",
+      "keywords": "ペクスンドク 白順徳 baek sundeok baek-sundeok エルフ 銀髪 韓服 ツルマギ 猫耳ニット帽 キャラ切替"
+    },
+    "ko": {
+      "name": "백순덕",
+      "studioTitle": "백순덕 Studio",
+      "tagline": "은발 엘프 한복 두루마기 · 48파츠 (소매 포함 외투 탈착)",
+      "featureHint": "팔 소매까지 완전히 벗겨지는 스마트웨어 네온 두루마기·사이드테일·노리개·니트 고양이 귀 물리 연동",
+      "keywords": "백순덕 baek sundeok baek-sundeok 엘프 은발 한복 두루마기 저고리 노리개 고양이 귀 니트 모자 캐릭터 전환"
+    }
+  }
+}
