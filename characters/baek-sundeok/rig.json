@@ -217,10 +217,10 @@
       "meshRows": 10,
       "src": "parts/bodice_goreum.png",
       "bounds": {
-        "x": 468,
-        "y": 514,
-        "w": 92,
-        "h": 175
+        "x": 466,
+        "y": 515,
+        "w": 95,
+        "h": 170
       },
       "visible": true,
       "opacity": 1
